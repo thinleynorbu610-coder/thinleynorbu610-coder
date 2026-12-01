@@ -1,108 +1,298 @@
 
-<!-- BANNER -->
-<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:6C63FF&height=200&section=header&text=Thinley%20Norbu&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Science%20Student%20%7C%20AI%20%26%20Full%20Stack%20Development&descSize=16&descAlignY=55" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=8B7CFF&center=true&vCenter=true&width=600&lines=Hello%2C+Welcome+to+my+GitHub!;Building+Ideas+into+Real+Projects;Learning+AI+%26+Full+Stack+Development;Creating+Technology+for+Real+Problems" />
-
-</div>
-
----
-
-## About Me
-
-Hi! I'm **Thinley Norbu**, a Computer Science student at **Gyalpozhing College of Information Technology (GCIT), Bhutan**.
-
-I'm interested in building practical software solutions using modern technologies, AI and full-stack development.
-
-- Computer Science Student at GCIT
--  Interested in Artificial Intelligence
--  Exploring Frontend and Backend Development
--  Learning by building real-world projects
--  Continuously improving my coding and problem-solving skills
-- 🇧🇹 Passionate about building technology that solves real problems in Bhutan
-
----
-
-## Technologies & Tools
+<!-- =================================================== -->
+<!--                 THINLEY NORBU                       -->
+<!--              GITHUB PROFILE README                  -->
+<!-- =================================================== -->
 
 <div align="center">
 
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css" />
-
-### Frameworks & Libraries
-
-<img src="https://skillicons.dev/icons?i=react,django,flask" />
-
-### Database & Tools
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,git,github,vscode" />
-
-</div>
-
----
-
-##  Featured Projects
-
-###  Lop-Rig — Learning Platform
-
-An online learning platform designed to connect students and teachers through digital lessons and educational content.
-
-🔗 **Live Website:** https://loprig.vercel.app/
-
-###  QuickBite — Smart Canteen Ordering
-
-A QR-based smart canteen ordering system designed to simplify food ordering and reduce queues in the campus canteen.
-
-###  Campus Guard — Student Outing Management
-
-A campus outing management system that uses QR scanning to manage and track student outing records.
-
-###  Bhutan Labour Dashboard
-
-An interactive data analytics dashboard exploring Bhutan Labour Force Survey data through statistical analysis and visualizations.
-
----
-
-## GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=thinleynorbu610-coder&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thinleynorbu610-coder&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:101426,50:29205A,100:7057D9&amp;height=220&amp;section=header&amp;text=THINLEY%20NORBU&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=COMPUTER%20SCIENCE%20%7C%20AI%20%26%20FULL%20STACK%20DEVELOPMENT&amp;descSize=14&amp;descColor=C8C1FF&amp;descAlignY=65" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=thinleynorbu610-coder&theme=tokyonight&hide_border=true" width="70%" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;duration=3000&amp;pause=1000&amp;color=A99AFF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Software+Developer+in+Progress;Building+Practical+Digital+Solutions;Exploring+Artificial+Intelligence;Learning+Through+Real+World+Projects" />
+
+<br/><br/>
+
+<a href="https://github.com/thinleynorbu610-coder">
+<img src="https://img.shields.io/badge/GitHub-thinleynorbu610--coder-25213D?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
+</a>
+<a href="https://myportfolio-1-9aq2.onrender.com/">
+<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-6655C9?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" />
+</a>
+
+<br/><br/>
 
 </div>
 
 ---
 
-##  Connect With Me
+<div align="center">
+
+# ABOUT ME
+
+**Computer Science Student | AI & Full-Stack Development**
+
+</div>
+
+I am **Thinley Norbu**, a Computer Science student at **Gyalpozhing College of Information Technology (GCIT), Bhutan**.
+
+My interest lies in developing modern software applications, exploring artificial intelligence and creating digital products that solve practical problems.
+
+I enjoy working across the development process, from designing user interfaces and building backend systems to database development and problem-solving.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### CURRENT FOCUS
+
+- Artificial Intelligence
+- Full-Stack Development
+- Frontend Engineering
+- Backend Development
+- Database Design
+- Data Structures and Algorithms
+
+</td>
+<td width="50%" valign="top">
+
+### DEVELOPMENT APPROACH
+
+- Learn by building projects
+- Understand code fundamentals
+- Solve real-world problems
+- Explore emerging technologies
+- Improve software architecture
+- Build practical digital products
+
+</td>
+</tr>
+</table>
+
+---
 
 <div align="center">
 
+# TECHNOLOGY STACK
+
+<sub>Languages, frameworks and development tools</sub>
+
+<br/><br/>
+
+</div>
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+**PROGRAMMING LANGUAGES**
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css&amp;perline=3" />
+
+</td>
+<td align="center" width="33%">
+
+**FRAMEWORKS**
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=react,django,flask&amp;perline=3" />
+
+</td>
+<td align="center" width="33%">
+
+**DATABASES & TOOLS**
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,git,github,vscode&amp;perline=3" />
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+# SELECTED PROJECTS
+
+<sub>Some of the applications and systems I have worked on</sub>
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+### LOP-RIG
+
+<img src="https://img.shields.io/badge/EDUCATION-6C63FF?style=flat-square" />
+
+</div>
+
+An online learning platform designed to connect teachers and students through digital lessons and educational content.
+
+**Project focus**
+
+- Online learning
+- Digital lesson management
+- Teacher and student experiences
+
+<div align="center">
+
+<a href="https://loprig.vercel.app/">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-6C63FF?style=for-the-badge" />
+</a>
+
+</div>
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+### QUICKBITE
+
+<img src="https://img.shields.io/badge/CAMPUS%20TECHNOLOGY-6C63FF?style=flat-square" />
+
+</div>
+
+A QR-based smart canteen ordering system designed to simplify campus food ordering and reduce queues.
+
+**Project focus**
+
+- QR-based ordering
+- Order management
+- Data Structures and Algorithms
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/PROJECT%20SHOWCASE-25213D?style=for-the-badge" />
+
+</div>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+### CAMPUS GUARD
+
+<img src="https://img.shields.io/badge/CAMPUS%20MANAGEMENT-6C63FF?style=flat-square" />
+
+</div>
+
+A campus outing management system designed to manage student outing records through QR scanning.
+
+**Project focus**
+
+- QR scanning
+- Student outing records
+- Administrative management
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/PROJECT%20SHOWCASE-25213D?style=for-the-badge" />
+
+</div>
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+### BHUTAN LABOUR DASHBOARD
+
+<img src="https://img.shields.io/badge/DATA%20ANALYTICS-6C63FF?style=flat-square" />
+
+</div>
+
+An interactive dashboard exploring Bhutan Labour Force Survey data through statistical analysis and visualizations.
+
+**Project focus**
+
+- Statistical analysis
+- Data visualization
+- Interactive dashboard
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/PROJECT%20SHOWCASE-25213D?style=for-the-badge" />
+
+</div>
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+# GITHUB PERFORMANCE
+
+<sub>Development activity and repository statistics</sub>
+
+<br/><br/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=thinleynorbu610-coder&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=101426&amp;title_color=A99AFF&amp;icon_color=8B7CFF&amp;text_color=D7D9E5" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thinleynorbu610-coder&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=101426&amp;title_color=A99AFF&amp;text_color=D7D9E5" />
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=thinleynorbu610-coder&amp;theme=tokyonight&amp;hide_border=true&amp;background=101426&amp;ring=A99AFF&amp;fire=8B7CFF&amp;currStreakLabel=A99AFF" />
+
+</div>
+
+---
+
+<div align="center">
+
+# CONTRIBUTION ACTIVITY
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=thinleynorbu610-coder&amp;bg_color=101426&amp;color=C8C1FF&amp;line=8B7CFF&amp;point=FFFFFF&amp;area=true&amp;hide_border=true&amp;custom_title=Contribution%20Graph" />
+
+</div>
+
+---
+
+<div align="center">
+
+# CONNECT WITH ME
+
+**Interested in technology, collaboration and building meaningful projects.**
+
+<br/>
+
 <a href="https://github.com/thinleynorbu610-coder">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
 </a>
 
 <a href="https://myportfolio-1-9aq2.onrender.com/">
-<img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=google-chrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-6655C9?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" />
 </a>
 
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=thinleynorbu610-coder&amp;label=PROFILE+VISITORS&amp;color=6655C9&amp;style=flat-square" />
+
+<br/><br/>
+
+**BUILDING TODAY. CREATING TOMORROW.**
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:101426,50:29205A,100:7057D9&amp;height=120&amp;section=footer" />
+
 </div>
 
----
-
-<div align="center">
-
-###  "Building today, creating tomorrow."
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:6C63FF&height=100&section=footer" width="100%"/>
-
-</div>
