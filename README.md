@@ -1,25 +1,20 @@
 
-<!-- ================================================= -->
-<!--              THINLEY NORBU                       -->
-<!--             GITHUB PROFILE                       -->
-<!-- ================================================= -->
 
 <div align="center">
 
 # THINLEY NORBU
 
-### COMPUTER SCIENCE STUDENT
-### AI & FULL-STACK DEVELOPMENT
+**COMPUTER SCIENCE STUDENT · AI & FULL-STACK DEVELOPMENT**
 
-Building modern applications and practical digital solutions.
+Building practical digital products, interactive experiences and software solutions.
 
 <br/>
 
-<a href="https://github.com/thinleynorbu610-coder">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://portfolio-thinley-norbu.onrender.com">
+  <img src="https://img.shields.io/badge/PERSONAL_PORTFOLIO-7057D9?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
-<a href="https://myportfolio-1-9aq2.onrender.com/">
-<img src="https://img.shields.io/badge/Portfolio-6655C9?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<a href="https://github.com/thinleynorbu610-coder">
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <br/><br/>
@@ -36,38 +31,189 @@ Building modern applications and practical digital solutions.
 
 </div>
 
-I am **Thinley Norbu**,
+I am **Thinley Norbu**, a Computer Science student at **Gyalpozhing College of Information Technology (GCIT), Bhutan**.
 
-a Computer Science student at **Gyalpozhing College of Information Technology (GCIT), Bhutan**.
+My interests include Artificial Intelligence, full-stack development, frontend engineering, backend systems, database design and UI/UX.
 
-I am passionate about software development, artificial intelligence and building practical digital solutions that address real-world problems.
+I enjoy learning by building real projects, experimenting with technologies and turning ideas into useful digital experiences.
 
-I enjoy exploring different areas of development, from designing user interfaces and developing backend systems to database management and problem-solving.
+### What I work on
+
+| Development | Interests |
+|:---|:---|
+| Frontend Development | Artificial Intelligence |
+| Backend Development | Full-Stack Applications |
+| Database Design | UI/UX Design |
+| Interactive Web Experiences | Data Structures & Algorithms |
+
+---
+
+<div align="center">
+
+## FEATURED EXPERIENCE
+
+### ROBOTDESIGNS — INTERACTIVE 3D ROBOT
+
+**An interactive 3D web experience built around a scroll-driven humanoid robot.**
+
+</div>
+
+A detailed 3D humanoid robot built from approximately 76 separate meshes. Visitors can explore its anatomy, watch its components separate and follow its assembly process through scrolling.
+
+<div align="center">
+
+<a href="https://robotdesigns.onrender.com">
+  <img src="https://img.shields.io/badge/OPEN_LIVE_3D_EXPERIENCE-7057D9?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+<a href="https://github.com/thinleynorbu610-coder/RobotDesigns">
+  <img src="https://img.shields.io/badge/EXPLORE_SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+**Experience highlights**
+
+- Scroll-driven 3D robot assembly and disassembly
+- Interactive robot anatomy and component details
+- Animated camera movements and engineering sections
+- React, TypeScript and Three.js-based 3D experience
+
+---
+
+<div align="center">
+
+## LIVE PROJECT PORTFOLIO
+
+A collection of websites, applications, interactive experiences and digital projects.
+
+</div>
+
+### 01 — Personal & Team Platforms
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### AREAS OF INTEREST
+<h3>PERSONAL PORTFOLIO</h3>
 
-- Artificial Intelligence
-- Full-Stack Development
-- Frontend Development
-- Backend Development
-- Database Design
-- Data Structures and Algorithms
+Personal developer website presenting my background, skills, projects, learning journey and contact information.
+
+<a href="https://portfolio-thinley-norbu.onrender.com">
+<img src="https://img.shields.io/badge/VISIT_LIVE_WEBSITE-7057D9?style=for-the-badge" />
+</a>
 
 </td>
 <td width="50%" valign="top">
 
-### DEVELOPMENT APPROACH
+<h3>NEXORA</h3>
 
-- Learning through real projects
-- Understanding code fundamentals
-- Building practical applications
-- Exploring modern technologies
-- Improving problem-solving skills
-- Developing useful software solutions
+A digital solutions and team platform representing collaborative development and technology projects.
+
+<a href="https://nexero-p6zr.onrender.com/">
+<img src="https://img.shields.io/badge/VISIT_LIVE_WEBSITE-7057D9?style=for-the-badge" />
+</a>
+
+</td>
+</tr>
+</table>
+
+### 02 — Interactive & Creative Web Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>HERITAGE LOOM</h3>
+
+A digital project focused on Bhutanese traditional products and heritage-inspired presentation.
+
+<a href="https://heritage-loom.onrender.com">
+<img src="https://img.shields.io/badge/VISIT_LIVE_WEBSITE-7057D9?style=for-the-badge" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>DRUKHAUS</h3>
+
+A website focused on Bhutanese house designs and duplex plans.
+
+<a href="https://drukhaus.onrender.com">
+<img src="https://img.shields.io/badge/VISIT_LIVE_WEBSITE-7057D9?style=for-the-badge" />
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>ROBOTDESIGNS</h3>
+
+An interactive 3D humanoid robot experience featuring anatomy exploration and scroll-based assembly.
+
+<a href="https://robotdesigns.onrender.com">
+<img src="https://img.shields.io/badge/OPEN_INTERACTIVE_DEMO-7057D9?style=for-the-badge" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>BULI TRULKU</h3>
+
+A digital presentation of Kyabje Buli Trulku Rinpoche's life, lineage, history and legacy.
+
+<a href="https://buli-trulku.onrender.com">
+<img src="https://img.shields.io/badge/VISIT_LIVE_WEBSITE-7057D9?style=for-the-badge" />
+</a>
+
+</td>
+</tr>
+</table>
+
+### 03 — Applications & Data Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>QUICKBITE — DRAGON BLOCK</h3>
+
+A smart QR-based campus canteen ordering system designed to simplify food ordering and order management.
+
+<a href="https://dragon-block.onrender.com">
+<img src="https://img.shields.io/badge/VISIT_LIVE_APPLICATION-7057D9?style=for-the-badge" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>BHUTAN LABOUR DASHBOARD</h3>
+
+An interactive data analytics dashboard exploring Bhutan Labour Force Survey data through statistical analysis and visualizations.
+
+<a href="https://bhutanlabourdashboard.onrender.com">
+<img src="https://img.shields.io/badge/VISIT_LIVE_DASHBOARD-7057D9?style=for-the-badge" />
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>LOP-RIG</h3>
+
+An online learning platform connecting teachers and students through digital lessons and educational content.
+
+<a href="https://loprig.vercel.app/">
+<img src="https://img.shields.io/badge/VISIT_LIVE_PLATFORM-7057D9?style=for-the-badge" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>CAMPUS GUARD</h3>
+
+A campus outing management project designed around QR scanning and student outing records.
 
 </td>
 </tr>
@@ -79,7 +225,7 @@ I enjoy exploring different areas of development, from designing user interfaces
 
 ## TECHNOLOGY STACK
 
-<sub>Programming languages, frameworks and development tools</sub>
+Tools and technologies I work with and continue to explore.
 
 </div>
 
@@ -87,29 +233,23 @@ I enjoy exploring different areas of development, from designing user interfaces
 <tr>
 <td align="center" width="33%" valign="top">
 
-### PROGRAMMING
+**PROGRAMMING**
 
-<br/>
-
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css&perline=2" />
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css&perline=3" />
 
 </td>
 <td align="center" width="33%" valign="top">
 
-### FRAMEWORKS
+**FRAMEWORKS**
 
-<br/>
-
-<img src="https://skillicons.dev/icons?i=react,django,flask&perline=2" />
+<img src="https://skillicons.dev/icons?i=react,django,flask&perline=3" />
 
 </td>
 <td align="center" width="33%" valign="top">
 
-### DATABASE & TOOLS
+**DATABASES & TOOLS**
 
-<br/>
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,git,github,vscode&perline=2" />
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,git,github,vscode&perline=3" />
 
 </td>
 </tr>
@@ -118,132 +258,8 @@ I enjoy exploring different areas of development, from designing user interfaces
 ---
 
 <div align="center">
-
-## FEATURED PROJECTS
-
-<sub>Selected software projects and development work</sub>
-
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<div align="center">
-
-### LOP-RIG
-
-<img src="https://img.shields.io/badge/EDUCATION-7057D9?style=flat-square" />
-
-</div>
-
-An online learning platform designed to connect teachers and students through digital lessons and educational content.
-
-**Project highlights**
-
-- Digital learning platform
-- Lesson management
-- Teacher and student experiences
-
-<div align="center">
-
-<a href="https://loprig.vercel.app/">
-<img src="https://img.shields.io/badge/VISIT%20LIVE%20WEBSITE-7057D9?style=for-the-badge" />
-</a>
-
-</div>
-
-</td>
-<td width="50%" valign="top">
-
-<div align="center">
-
-### QUICKBITE
-
-<img src="https://img.shields.io/badge/CAMPUS%20TECHNOLOGY-7057D9?style=flat-square" />
-
-</div>
-
-A QR-based smart canteen ordering system designed to simplify campus food ordering and reduce queues.
-
-**Project highlights**
-
-- QR-based ordering
-- Order management
-- Data Structures and Algorithms
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<div align="center">
-
-### CAMPUS GUARD
-
-<img src="https://img.shields.io/badge/CAMPUS%20MANAGEMENT-7057D9?style=flat-square" />
-
-</div>
-
-A campus outing management system designed to manage student outing records through QR scanning.
-
-**Project highlights**
-
-- QR scanning
-- Student outing records
-- Administrative management
-
-</td>
-<td width="50%" valign="top">
-
-<div align="center">
-
-### BHUTAN LABOUR DASHBOARD
-
-<img src="https://img.shields.io/badge/DATA%20ANALYTICS-7057D9?style=flat-square" />
-
-</div>
-
-An interactive dashboard exploring Bhutan Labour Force Survey data through statistical analysis and visualizations.
-
-**Project highlights**
-
-- Statistical analysis
-- Data visualization
-- Interactive dashboard
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-<h2>Featured Project</h2>
-
-<h3>RobotDesigns — Interactive 3D Robot</h3>
-
-<p>
-  A scroll-driven 3D humanoid robot experience.
-  Explore its anatomy, assembly process and engineering details.
-</p>
-
-<p>
-  <a href="https://robotdesigns.onrender.com">
-    <strong>VIEW LIVE DEMO</strong>
-  </a>
-  &nbsp; | &nbsp;
-  <a href="https://github.com/thinleynorbu610-coder/RobotDesigns">
-    VIEW SOURCE CODE
-  </a>
-</p>
 
 ## GITHUB STATISTICS
-
-<sub>Repository statistics and programming language distribution</sub>
-
-<br/><br/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=thinleynorbu610-coder&show_icons=true&theme=tokyonight&hide_border=true&bg_color=101426&title_color=A99AFF&icon_color=8B7CFF&text_color=D7D9E5" />
 
@@ -259,29 +275,17 @@ An interactive dashboard exploring Bhutan Labour Force Survey data through stati
 
 <div align="center">
 
-
-## CONTRIBUTION ACTIVITY
-
-My GitHub contribution calendar below reflects my development activity.
-
-</div>
-
----
-
-<div align="center">
-
 ## CONNECT WITH ME
 
-Interested in technology, collaboration and building meaningful projects.
+Interested in technology, collaboration and building meaningful digital products.
 
 <br/><br/>
 
 <a href="https://github.com/thinleynorbu610-coder">
 <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-
-<a href="https://myportfolio-1-9aq2.onrender.com/">
-<img src="https://img.shields.io/badge/PORTFOLIO-6655C9?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<a href="https://portfolio-thinley-norbu.onrender.com">
+<img src="https://img.shields.io/badge/PORTFOLIO-7057D9?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
 <br/><br/>
@@ -290,4 +294,3 @@ Interested in technology, collaboration and building meaningful projects.
 
 </div>
 
-<!-- END OF PROFILE -->
