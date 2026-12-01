@@ -200,16 +200,6 @@ An interactive data analytics dashboard exploring Bhutan Labour Force Survey dat
 <tr>
 <td width="50%" valign="top">
 
-<h3>LOP-RIG</h3>
-
-An online learning platform connecting teachers and students through digital lessons and educational content.
-
-<a href="https://loprig.vercel.app/">
-<img src="https://img.shields.io/badge/VISIT_LIVE_PLATFORM-7057D9?style=for-the-badge" />
-</a>
-
-</td>
-<td width="50%" valign="top">
 
 <h3>CAMPUS GUARD</h3>
 
