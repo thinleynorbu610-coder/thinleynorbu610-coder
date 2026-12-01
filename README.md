@@ -1,24 +1,30 @@
 
-
-<!-- ================================================== -->
-<!--              THINLEY NORBU                         -->
-<!--              GITHUB PROFILE                        -->
-<!-- ================================================== -->
+<!-- ================================================= -->
+<!--              THINLEY NORBU                       -->
+<!--             GITHUB PROFILE                       -->
+<!-- ================================================= -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:101426,50:29205A,100:7057D9&amp;height=220&amp;section=header&amp;text=THINLEY%20NORBU&amp;fontSize=52&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=COMPUTER%20SCIENCE%20%7C%20AI%20%26%20FULL%20STACK%20DEVELOPMENT&amp;descSize=14&amp;descColor=D5CEFF&amp;descAlignY=62" />
+# THINLEY NORBU
+
+### COMPUTER SCIENCE STUDENT
+### AI & FULL-STACK DEVELOPMENT
+
+Building modern applications and practical digital solutions.
 
 <br/>
 
 <a href="https://github.com/thinleynorbu610-coder">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://myportfolio-1-9aq2.onrender.com/">
-<img src="https://img.shields.io/badge/PORTFOLIO-6655C9?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/Portfolio-6655C9?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
 <br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=thinleynorbu610-coder&label=PROFILE+VISITORS&color=7057D9&style=flat-square" />
 
 </div>
 
@@ -28,40 +34,38 @@
 
 ## ABOUT ME
 
-**Computer Science Student | AI & Full-Stack Development**
-
 </div>
 
 I am **Thinley Norbu**, a Computer Science student at **Gyalpozhing College of Information Technology (GCIT), Bhutan**.
 
-I am passionate about software engineering, artificial intelligence and developing practical digital solutions.
+I am passionate about software development, artificial intelligence and building practical digital solutions that address real-world problems.
 
-My interests include frontend development, backend engineering, database design, UI/UX and exploring how modern technologies can solve real-world problems.
+I enjoy exploring different areas of development, from designing user interfaces and developing backend systems to database management and problem-solving.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### CURRENT INTERESTS
+### AREAS OF INTEREST
 
 - Artificial Intelligence
 - Full-Stack Development
-- Frontend Engineering
+- Frontend Development
 - Backend Development
-- Database Management
+- Database Design
 - Data Structures and Algorithms
 
 </td>
 <td width="50%" valign="top">
 
-### MY APPROACH
+### DEVELOPMENT APPROACH
 
 - Learning through real projects
 - Understanding code fundamentals
 - Building practical applications
-- Exploring new technologies
+- Exploring modern technologies
 - Improving problem-solving skills
-- Developing meaningful software
+- Developing useful software solutions
 
 </td>
 </tr>
@@ -73,7 +77,7 @@ My interests include frontend development, backend engineering, database design,
 
 ## TECHNOLOGY STACK
 
-<sub>Technologies and tools I work with and continue to explore</sub>
+<sub>Programming languages, frameworks and development tools</sub>
 
 </div>
 
@@ -81,11 +85,11 @@ My interests include frontend development, backend engineering, database design,
 <tr>
 <td align="center" width="33%" valign="top">
 
-### LANGUAGES
+### PROGRAMMING
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css&amp;perline=2" />
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css&perline=2" />
 
 </td>
 <td align="center" width="33%" valign="top">
@@ -94,7 +98,7 @@ My interests include frontend development, backend engineering, database design,
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=react,django,flask&amp;perline=2" />
+<img src="https://skillicons.dev/icons?i=react,django,flask&perline=2" />
 
 </td>
 <td align="center" width="33%" valign="top">
@@ -103,7 +107,7 @@ My interests include frontend development, backend engineering, database design,
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,git,github,vscode&amp;perline=2" />
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,git,github,vscode&perline=2" />
 
 </td>
 </tr>
@@ -133,9 +137,9 @@ My interests include frontend development, backend engineering, database design,
 
 An online learning platform designed to connect teachers and students through digital lessons and educational content.
 
-**Core areas**
+**Project highlights**
 
-- Digital learning
+- Digital learning platform
 - Lesson management
 - Teacher and student experiences
 
@@ -160,7 +164,7 @@ An online learning platform designed to connect teachers and students through di
 
 A QR-based smart canteen ordering system designed to simplify campus food ordering and reduce queues.
 
-**Core areas**
+**Project highlights**
 
 - QR-based ordering
 - Order management
@@ -168,6 +172,7 @@ A QR-based smart canteen ordering system designed to simplify campus food orderi
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
@@ -181,7 +186,7 @@ A QR-based smart canteen ordering system designed to simplify campus food orderi
 
 A campus outing management system designed to manage student outing records through QR scanning.
 
-**Core areas**
+**Project highlights**
 
 - QR scanning
 - Student outing records
@@ -200,7 +205,7 @@ A campus outing management system designed to manage student outing records thro
 
 An interactive dashboard exploring Bhutan Labour Force Survey data through statistical analysis and visualizations.
 
-**Core areas**
+**Project highlights**
 
 - Statistical analysis
 - Data visualization
@@ -216,17 +221,17 @@ An interactive dashboard exploring Bhutan Labour Force Survey data through stati
 
 ## GITHUB STATISTICS
 
-<sub>Repository statistics and development activity</sub>
+<sub>Repository statistics and programming language distribution</sub>
 
 <br/><br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=thinleynorbu610-coder&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=101426&amp;title_color=A99AFF&amp;icon_color=8B7CFF&amp;text_color=D7D9E5" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=thinleynorbu610-coder&show_icons=true&theme=tokyonight&hide_border=true&bg_color=101426&title_color=A99AFF&icon_color=8B7CFF&text_color=D7D9E5" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thinleynorbu610-coder&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=101426&amp;title_color=A99AFF&amp;text_color=D7D9E5" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thinleynorbu610-coder&layout=compact&theme=tokyonight&hide_border=true&bg_color=101426&title_color=A99AFF&text_color=D7D9E5" />
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=thinleynorbu610-coder&amp;theme=tokyonight&amp;hide_border=true&amp;background=101426&amp;ring=A99AFF&amp;fire=8B7CFF&amp;currStreakLabel=A99AFF" />
+<img width="75%" src="https://streak-stats.demolab.com?user=thinleynorbu610-coder&theme=tokyonight&hide_border=true&background=101426&ring=A99AFF&fire=8B7CFF&currStreakLabel=A99AFF" />
 
 </div>
 
@@ -236,7 +241,7 @@ An interactive dashboard exploring Bhutan Labour Force Survey data through stati
 
 ## CONTRIBUTION ACTIVITY
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=thinleynorbu610-coder&amp;bg_color=101426&amp;color=C8C1FF&amp;line=8B7CFF&amp;point=FFFFFF&amp;area=true&amp;hide_border=true&amp;custom_title=Contribution%20Activity" />
+My GitHub contribution calendar below reflects my development activity.
 
 </div>
 
@@ -251,24 +256,16 @@ Interested in technology, collaboration and building meaningful projects.
 <br/><br/>
 
 <a href="https://github.com/thinleynorbu610-coder">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <a href="https://myportfolio-1-9aq2.onrender.com/">
-<img src="https://img.shields.io/badge/MY%20PORTFOLIO-6655C9?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/PORTFOLIO-6655C9?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=thinleynorbu610-coder&amp;label=PROFILE+VISITS&amp;color=7057D9&amp;style=flat-square" />
 
 <br/><br/>
 
 **BUILDING TODAY. CREATING TOMORROW.**
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:101426,50:29205A,100:7057D9&amp;height=120&amp;section=footer" />
 
 </div>
 
