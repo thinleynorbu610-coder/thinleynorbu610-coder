@@ -220,6 +220,24 @@ An interactive dashboard exploring Bhutan Labour Force Survey data through stati
 ---
 
 <div align="center">
+<h2>Featured Project</h2>
+
+<h3>RobotDesigns — Interactive 3D Robot</h3>
+
+<p>
+  A scroll-driven 3D humanoid robot experience.
+  Explore its anatomy, assembly process and engineering details.
+</p>
+
+<p>
+  <a href="https://robotdesigns.onrender.com">
+    <strong>VIEW LIVE DEMO</strong>
+  </a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/thinleynorbu610-coder/RobotDesigns">
+    VIEW SOURCE CODE
+  </a>
+</p>
 
 ## GITHUB STATISTICS
 
@@ -240,6 +258,7 @@ An interactive dashboard exploring Bhutan Labour Force Survey data through stati
 ---
 
 <div align="center">
+
 
 ## CONTRIBUTION ACTIVITY
 
