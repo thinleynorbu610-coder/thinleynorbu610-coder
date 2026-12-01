@@ -36,7 +36,8 @@ Building modern applications and practical digital solutions.
 
 </div>
 
-I am **Thinley Norbu**, a Computer Science student at **Gyalpozhing College of Information Technology (GCIT), Bhutan**.
+I am **Thinley Norbu**,
+a Computer Science student at **Gyalpozhing College of Information Technology (GCIT), Bhutan**.
 
 I am passionate about software development, artificial intelligence and building practical digital solutions that address real-world problems.
 
