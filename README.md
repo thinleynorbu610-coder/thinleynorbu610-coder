@@ -1,25 +1,21 @@
 
 
-<!-- =================================================== -->
-<!--                 THINLEY NORBU                       -->
-<!--              GITHUB PROFILE README                  -->
-<!-- =================================================== -->
+<!-- ================================================== -->
+<!--              THINLEY NORBU                         -->
+<!--              GITHUB PROFILE                        -->
+<!-- ================================================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:101426,50:29205A,100:7057D9&amp;height=220&amp;section=header&amp;text=THINLEY%20NORBU&amp;fontSize=48&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=COMPUTER%20SCIENCE%20%7C%20AI%20%26%20FULL%20STACK%20DEVELOPMENT&amp;descSize=14&amp;descColor=C8C1FF&amp;descAlignY=65" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:101426,50:29205A,100:7057D9&amp;height=220&amp;section=header&amp;text=THINLEY%20NORBU&amp;fontSize=52&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=COMPUTER%20SCIENCE%20%7C%20AI%20%26%20FULL%20STACK%20DEVELOPMENT&amp;descSize=14&amp;descColor=D5CEFF&amp;descAlignY=62" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;duration=3000&amp;pause=1000&amp;color=A99AFF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Software+Developer+in+Progress;Building+Practical+Digital+Solutions;Exploring+Artificial+Intelligence;Learning+Through+Real+World+Projects" />
-
-<br/><br/>
-
 <a href="https://github.com/thinleynorbu610-coder">
-<img src="https://img.shields.io/badge/GitHub-thinleynorbu610--coder-25213D?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
 </a>
 <a href="https://myportfolio-1-9aq2.onrender.com/">
-<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-6655C9?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/PORTFOLIO-6655C9?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" />
 </a>
 
 <br/><br/>
@@ -30,7 +26,7 @@
 
 <div align="center">
 
-# ABOUT ME
+## ABOUT ME
 
 **Computer Science Student | AI & Full-Stack Development**
 
@@ -38,34 +34,34 @@
 
 I am **Thinley Norbu**, a Computer Science student at **Gyalpozhing College of Information Technology (GCIT), Bhutan**.
 
-My interest lies in developing modern software applications, exploring artificial intelligence and creating digital products that solve practical problems.
+I am passionate about software engineering, artificial intelligence and developing practical digital solutions.
 
-I enjoy working across the development process, from designing user interfaces and building backend systems to database development and problem-solving.
+My interests include frontend development, backend engineering, database design, UI/UX and exploring how modern technologies can solve real-world problems.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### CURRENT FOCUS
+### CURRENT INTERESTS
 
 - Artificial Intelligence
 - Full-Stack Development
 - Frontend Engineering
 - Backend Development
-- Database Design
+- Database Management
 - Data Structures and Algorithms
 
 </td>
 <td width="50%" valign="top">
 
-### DEVELOPMENT APPROACH
+### MY APPROACH
 
-- Learn by building projects
-- Understand code fundamentals
-- Solve real-world problems
-- Explore emerging technologies
-- Improve software architecture
-- Build practical digital products
+- Learning through real projects
+- Understanding code fundamentals
+- Building practical applications
+- Exploring new technologies
+- Improving problem-solving skills
+- Developing meaningful software
 
 </td>
 </tr>
@@ -75,41 +71,39 @@ I enjoy working across the development process, from designing user interfaces a
 
 <div align="center">
 
-# TECHNOLOGY STACK
+## TECHNOLOGY STACK
 
-<sub>Languages, frameworks and development tools</sub>
-
-<br/><br/>
+<sub>Technologies and tools I work with and continue to explore</sub>
 
 </div>
 
 <table>
 <tr>
-<td align="center" width="33%">
+<td align="center" width="33%" valign="top">
 
-**PROGRAMMING LANGUAGES**
+### LANGUAGES
 
-<br/><br/>
+<br/>
 
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css&amp;perline=3" />
-
-</td>
-<td align="center" width="33%">
-
-**FRAMEWORKS**
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=react,django,flask&amp;perline=3" />
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css&amp;perline=2" />
 
 </td>
-<td align="center" width="33%">
+<td align="center" width="33%" valign="top">
 
-**DATABASES & TOOLS**
+### FRAMEWORKS
 
-<br/><br/>
+<br/>
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,git,github,vscode&amp;perline=3" />
+<img src="https://skillicons.dev/icons?i=react,django,flask&amp;perline=2" />
+
+</td>
+<td align="center" width="33%" valign="top">
+
+### DATABASE & TOOLS
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,git,github,vscode&amp;perline=2" />
 
 </td>
 </tr>
@@ -119,9 +113,9 @@ I enjoy working across the development process, from designing user interfaces a
 
 <div align="center">
 
-# SELECTED PROJECTS
+## FEATURED PROJECTS
 
-<sub>Some of the applications and systems I have worked on</sub>
+<sub>Selected software projects and development work</sub>
 
 </div>
 
@@ -133,22 +127,22 @@ I enjoy working across the development process, from designing user interfaces a
 
 ### LOP-RIG
 
-<img src="https://img.shields.io/badge/EDUCATION-6C63FF?style=flat-square" />
+<img src="https://img.shields.io/badge/EDUCATION-7057D9?style=flat-square" />
 
 </div>
 
 An online learning platform designed to connect teachers and students through digital lessons and educational content.
 
-**Project focus**
+**Core areas**
 
-- Online learning
-- Digital lesson management
+- Digital learning
+- Lesson management
 - Teacher and student experiences
 
 <div align="center">
 
 <a href="https://loprig.vercel.app/">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-6C63FF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/VISIT%20LIVE%20WEBSITE-7057D9?style=for-the-badge" />
 </a>
 
 </div>
@@ -160,23 +154,17 @@ An online learning platform designed to connect teachers and students through di
 
 ### QUICKBITE
 
-<img src="https://img.shields.io/badge/CAMPUS%20TECHNOLOGY-6C63FF?style=flat-square" />
+<img src="https://img.shields.io/badge/CAMPUS%20TECHNOLOGY-7057D9?style=flat-square" />
 
 </div>
 
 A QR-based smart canteen ordering system designed to simplify campus food ordering and reduce queues.
 
-**Project focus**
+**Core areas**
 
 - QR-based ordering
 - Order management
 - Data Structures and Algorithms
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/PROJECT%20SHOWCASE-25213D?style=for-the-badge" />
-
-</div>
 
 </td>
 </tr>
@@ -187,23 +175,17 @@ A QR-based smart canteen ordering system designed to simplify campus food orderi
 
 ### CAMPUS GUARD
 
-<img src="https://img.shields.io/badge/CAMPUS%20MANAGEMENT-6C63FF?style=flat-square" />
+<img src="https://img.shields.io/badge/CAMPUS%20MANAGEMENT-7057D9?style=flat-square" />
 
 </div>
 
 A campus outing management system designed to manage student outing records through QR scanning.
 
-**Project focus**
+**Core areas**
 
 - QR scanning
 - Student outing records
 - Administrative management
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/PROJECT%20SHOWCASE-25213D?style=for-the-badge" />
-
-</div>
 
 </td>
 <td width="50%" valign="top">
@@ -212,23 +194,17 @@ A campus outing management system designed to manage student outing records thro
 
 ### BHUTAN LABOUR DASHBOARD
 
-<img src="https://img.shields.io/badge/DATA%20ANALYTICS-6C63FF?style=flat-square" />
+<img src="https://img.shields.io/badge/DATA%20ANALYTICS-7057D9?style=flat-square" />
 
 </div>
 
 An interactive dashboard exploring Bhutan Labour Force Survey data through statistical analysis and visualizations.
 
-**Project focus**
+**Core areas**
 
 - Statistical analysis
 - Data visualization
 - Interactive dashboard
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/PROJECT%20SHOWCASE-25213D?style=for-the-badge" />
-
-</div>
 
 </td>
 </tr>
@@ -238,9 +214,9 @@ An interactive dashboard exploring Bhutan Labour Force Survey data through stati
 
 <div align="center">
 
-# GITHUB PERFORMANCE
+## GITHUB STATISTICS
 
-<sub>Development activity and repository statistics</sub>
+<sub>Repository statistics and development activity</sub>
 
 <br/><br/>
 
@@ -258,9 +234,9 @@ An interactive dashboard exploring Bhutan Labour Force Survey data through stati
 
 <div align="center">
 
-# CONTRIBUTION ACTIVITY
+## CONTRIBUTION ACTIVITY
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=thinleynorbu610-coder&amp;bg_color=101426&amp;color=C8C1FF&amp;line=8B7CFF&amp;point=FFFFFF&amp;area=true&amp;hide_border=true&amp;custom_title=Contribution%20Graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=thinleynorbu610-coder&amp;bg_color=101426&amp;color=C8C1FF&amp;line=8B7CFF&amp;point=FFFFFF&amp;area=true&amp;hide_border=true&amp;custom_title=Contribution%20Activity" />
 
 </div>
 
@@ -268,31 +244,32 @@ An interactive dashboard exploring Bhutan Labour Force Survey data through stati
 
 <div align="center">
 
-# CONNECT WITH ME
+## CONNECT WITH ME
 
-**Interested in technology, collaboration and building meaningful projects.**
+Interested in technology, collaboration and building meaningful projects.
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/thinleynorbu610-coder">
 <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
 </a>
 
 <a href="https://myportfolio-1-9aq2.onrender.com/">
-<img src="https://img.shields.io/badge/PORTFOLIO-6655C9?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/MY%20PORTFOLIO-6655C9?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" />
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=thinleynorbu610-coder&amp;label=PROFILE+VISITORS&amp;color=6655C9&amp;style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=thinleynorbu610-coder&amp;label=PROFILE+VISITS&amp;color=7057D9&amp;style=flat-square" />
 
 <br/><br/>
 
 **BUILDING TODAY. CREATING TOMORROW.**
 
-<br/>
+<br/><br/>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:101426,50:29205A,100:7057D9&amp;height=120&amp;section=footer" />
 
 </div>
 
+<!-- END OF PROFILE -->
