@@ -59,7 +59,7 @@ An interactive 3D web experience built around a scroll-driven humanoid robot mad
 <h4>Personal Portfolio</h4>
 <p>My developer website presenting my background, skills, projects, learning journey and contact information.</p>
 <p><code>Portfolio</code> <code>Personal Website</code></p>
-<a href="https://portfolio-thinley-norbu.onrender.com"><img src="https://img.shields.io/badge/Live_Site-0F766E?style=flat-square&logo=googlechrome&logoColor=white" height="26" alt="Personal Portfolio live site" /></a>
+<a href="https://thinley-norbu.onrender.com/"><img src="https://img.shields.io/badge/Live_Site-0F766E?style=flat-square&logo=googlechrome&logoColor=white" height="26" alt="Personal Portfolio live site" /></a>
 </td>
 <td width="50%" valign="top">
 <h4>Nexora</h4>
@@ -147,7 +147,7 @@ An interactive 3D web experience built around a scroll-driven humanoid robot mad
 
 Interested in technology, collaboration and building meaningful digital products.
 
-<a href="https://portfolio-thinley-norbu.onrender.com"><img src="https://img.shields.io/badge/View_Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View portfolio" /></a>
+<a href="https://thinley-norbu.onrender.com/"><img src="https://img.shields.io/badge/View_Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View portfolio" /></a>
 <a href="https://github.com/thinleynorbu610-coder"><img src="https://img.shields.io/badge/Follow_on_GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
 
 <br/><br/>
