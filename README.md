@@ -3,9 +3,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?section=header&type=waving&color=0:0F172A,55:1E3A8A,100:0F766E&height=220&text=Thinley%20Norbu&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=Computer%20Science%20Student%20%7C%20AI%20and%20Full-Stack%20Development&descSize=18&descAlignY=57" alt="Thinley Norbu - Computer Science Student, AI and Full-Stack Development" />
-
-<img src="https://readme-typing-svg.demolab.com?center=true&vCenter=true&font=Fira+Code&weight=500&size=20&duration=3500&pause=1200&color=0EA5E9&width=700&height=40&lines=Building+practical+digital+products;Creating+interactive+web+experiences;Turning+ideas+into+software+solutions" alt="Building practical digital products and interactive web experiences" />
+<img width="100%" src="./banner.svg" alt="Thinley Norbu - Computer Science student at GCIT, Bhutan. AI, full-stack development and UI/UX." />
 
 <br/><br/>
 
