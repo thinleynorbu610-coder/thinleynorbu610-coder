@@ -1,4 +1,3 @@
-
 <!-- Palette: Navy 0F172A | Blue 1E3A8A | Teal 0F766E | Mint 2DD4BF | Sky 38BDF8 -->
 
 <div align="center">
