@@ -9,7 +9,7 @@
 
 <br/><br/>
 
-<a href="https://portfolio-thinley-norbu.onrender.com"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://thinley-norbu.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://github.com/thinleynorbu610-coder"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <img src="https://komarev.com/ghpvc/?username=thinleynorbu610-coder&label=PROFILE+VIEWS&color=1E3A8A&style=for-the-badge" alt="Profile views" />
 
